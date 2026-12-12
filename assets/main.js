@@ -34,3 +34,19 @@
   // הודעת פרטיות
   try{var c=document.getElementById('cookie');if(c&&!localStorage.getItem('rz_notice')){c.hidden=false;document.getElementById('cookie-ok').addEventListener('click',function(){localStorage.setItem('rz_notice','1');c.hidden=true;});}}catch(e){}
 })();
+
+document.querySelectorAll('.yt-facade').forEach(function (f) {
+  var b = f.querySelector('.yt-play');
+  if (!b) return;
+  b.addEventListener('click', function () {
+    var i = document.createElement('iframe');
+    i.src = 'https://www.youtube-nocookie.com/embed/' + f.getAttribute('data-yt') + '?autoplay=1&rel=0';
+    i.title = f.getAttribute('data-title') || 'סרטון';
+    i.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    i.allowFullscreen = true;
+    i.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.innerHTML = '';
+    f.appendChild(i);
+    i.focus();
+  });
+});
