@@ -331,3 +331,7 @@ body{padding-bottom:84px}
 .yt-play:focus-visible{outline:4px solid #F2C14E;outline-offset:-6px}
 .video figcaption{margin-top:.6rem;font-size:var(--text-sm);color:var(--muted)}
 .card h2.h3{font-size:var(--text-lg,1.15rem);line-height:1.3}
+.rfig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem;margin:1rem 0}
+.rfig{margin:0;background:#fff;border:1px solid #d9dcd6;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.rfig img{display:block;width:100%;height:auto;background:#fff;border-bottom:1px solid #e6e8e3}
+.rfig figcaption{padding:.8rem 1rem 1rem;font-size:.95rem;line-height:1.6}
