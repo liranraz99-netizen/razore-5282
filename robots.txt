@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liranraz99-netizen.github.io/razore-5282/sitemap.xml
