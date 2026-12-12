@@ -50,3 +50,4 @@ document.querySelectorAll('.yt-facade').forEach(function (f) {
     i.focus();
   });
 });
+(function(){function m(){var h=0;document.querySelectorAll('.sticky-cta').forEach(function(e){var r=e.getBoundingClientRect(),s=getComputedStyle(e);if(s.position==='fixed'&&s.display!=='none'&&r.height>0&&r.bottom>=innerHeight-2)h=Math.max(h,r.height);});document.documentElement.style.setProperty('--qa-fab-h',h+'px');}if(document.readyState!=='loading')m();else document.addEventListener('DOMContentLoaded',m);addEventListener('load',m);addEventListener('resize',m);})();
