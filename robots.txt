@@ -1,3 +1,15 @@
+# כל הסורקים
 User-agent: *
 Allow: /
+
+# בוטים של מנועי חיפוש ומערכות AI: מותרים במפורש
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://5282.co.il/sitemap.xml
