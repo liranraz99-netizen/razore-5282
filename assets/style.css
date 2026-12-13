@@ -359,3 +359,6 @@ body{padding-bottom:64px}}
 .hero.sm .eyebrow{justify-self:start}
 
 .rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
+
+/* rz-responsive */
+img,video,iframe,canvas,embed,object{max-width:100%}video{height:auto}pre{max-width:100%;overflow-x:auto}table{max-width:100%}.table-wrap,.tbl,.table-scroll{max-width:100%;overflow-x:auto}p,li,td,th,h1,h2,h3,h4,dd,summary{overflow-wrap:break-word}.hp{inset-inline-start:0!important;clip-path:inset(50%)!important;pointer-events:none}
