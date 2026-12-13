@@ -23,7 +23,10 @@ html:is([lang=ar],[lang=ru]) body{overflow-wrap:break-word}
 html:is([lang=ar],[lang=ru]) .site-header .wrap>*{min-width:0}
 html:is([lang=ar],[lang=ru]) .site-header .wrap>a:first-child,html:is([lang=ar],[lang=ru]) .site-header .brand{flex:1 1 auto;min-width:0}
 html:is([lang=ar],[lang=ru]) .site-header :is(.menu-btn,.nav-toggle,.menu-toggle,button[aria-controls]){flex-shrink:0}
-html:is([lang=ar],[lang=ru]) .site-header .brand :is(b,small,span,strong){overflow-wrap:anywhere}
+html:is([lang=ar],[lang=ru]) .site-header .brand :is(b,small,span,strong){overflow-wrap:anywhere;white-space:normal}
 bdi.rz-he{unicode-bidi:isolate}
 @media (max-width:600px){html:is([lang=ru],[lang=ar]) body,html:is([lang=ru],[lang=ar]) body *{overflow-wrap:anywhere}}
 html:is([lang=ar],[lang=ru]) :is(.lseo-fab,.callbar,.mob-cta,.qa-mbar)>a{white-space:normal;min-width:0;text-align:center;line-height:1.2}
+html:is([lang=ar],[lang=ru]) :is(main,footer,.site-footer) p a:not([class]){text-decoration:underline}
+@media (max-width:600px){html:is([lang=ar],[lang=ru]) :is(h1,h2,h3) *,html:is([lang=ar],[lang=ru]) :is(.btn,.button,.cta,[class*=btn]){white-space:normal}}
+@media (max-width:600px){html:is([lang=ar],[lang=ru]) :is(h1,h2,h3,p) [style*=nowrap]{white-space:normal!important}}
