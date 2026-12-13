@@ -357,3 +357,5 @@ body{padding-bottom:84px}
 body{padding-bottom:64px}}
 .hero.sm .wrap{row-gap:.6rem}.hero.sm .wrap>*{margin-block:0}.hero.sm .hero-cta{margin-top:.4rem}
 .hero.sm .eyebrow{justify-self:start}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
